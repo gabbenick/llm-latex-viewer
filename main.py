@@ -5,7 +5,7 @@ import re
 
 # --- Configurações ---
 OLLAMA_URL = "http://localhost:11434/api/generate"
-MODEL_NAME = "deepseek-coder-v2:16b"
+MODEL_NAME = "gpt-oss:20b"
 
 # --- Funções ---
 
